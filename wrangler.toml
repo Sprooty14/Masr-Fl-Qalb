@@ -1,0 +1,7 @@
+name = "masr-fl-qalb"
+main = "src/index.js"
+compatibility_date = "2026-12-12"
+
+[assets]
+directory = "./"
+binding = "ASSETS"
